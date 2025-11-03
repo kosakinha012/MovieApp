@@ -1,0 +1,120 @@
+.homepage {
+  background-color: #0f0f0f;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ========== Banner único (quando pesquisa) ========== */
+.homepage-banner {
+  position: relative;
+  height: 70vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+}
+
+.banner-overlay {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.3));
+  display: flex;
+  align-items: flex-end;
+}
+
+.banner-info {
+  padding: 3rem;
+  max-width: 700px;
+}
+
+.banner-info h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #facc15;
+  text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.8);
+}
+
+.banner-info p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #ccc;
+}
+
+.banner-buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.watch-btn {
+  background-color: #7e22ce;
+  color: #fff;
+  font-size: 1rem;
+  padding: 0.8rem 1.6rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.watch-btn:hover {
+  background-color: #9333ea;
+}
+
+.fav-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.fav-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ========== Carrossel automático ========== */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  overflow: hidden;
+}
+
+.carousel {
+  display: flex;
+  width: 400%;
+  animation: slide 20s infinite;
+}
+
+.carousel-slide {
+  min-width: 100%;
+  height: 70vh; /* ou outro valor que você queira para altura */
+  background-size: cover; /* cobre o container, mantém proporção */  /* importante */  
+  background-position: center; /* centraliza a imagem */  
+  background-repeat: no-repeat; /* evita repetição */  
+}
+
+
+@keyframes slide {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(0); }
+  25% { transform: translateX(-100%); }
+  45% { transform: translateX(-100%); }
+  50% { transform: translateX(-200%); }
+  70% { transform: translateX(-200%); }
+  75% { transform: translateX(-300%); }
+  95% { transform: translateX(-300%); }
+  100% { transform: translateX(0); }
+}
+
+.homepage-movies {
+  padding: 2rem;
+}

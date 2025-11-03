@@ -1,0 +1,249 @@
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card-movie {
+    width: 240px;
+    height: 301px;
+    border-radius: 18px;
+    overflow: hidden;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    position: relative;
+    
+}
+
+.card-movie .main {
+    position: relative;
+}
+
+.card-movie .main img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 18px 18px 0 0;
+    border-bottom: 3px solid #fff;
+}
+
+.card-movie .favorite {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: #fff;
+    border-radius: 10%;
+    padding: 8px;
+    font-size: 14px;
+    color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+
+
+.card-movie .footer {
+    position: absolute;
+    bottom: 0;
+    width: 255px;
+    padding: 20px 15px 20px 15px;
+    color: #23234a;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 0 0 18px 18px;
+    z-index: 2;
+    box-sizing: border-box;
+}
+
+.card-movie .titulo {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+    color: #000000;
+    letter-spacing: 0.5px;
+}
+
+.card-movie .descricao {
+    font-size: 14px;
+    color: #000000;
+    margin: 4px 0 0;
+    font-weight: 500;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card-movie {
+  width: 240px;
+  height: 301px;
+  border-radius: 18px;
+  overflow: hidden;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.card-movie:hover {
+  transform: scale(1.05);
+}
+
+.card-movie .main {
+  position: relative;
+}
+
+.card-movie .main img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 18px 18px 0 0;
+}
+
+.card-movie .favorite {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #ffffffcc;
+  border-radius: 50%;
+  padding: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.card-movie .footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 0 0 18px 18px;
+  box-sizing: border-box;
+}
+
+.card-movie .titulo {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.card-movie .descricao {
+  font-size: 14px;
+  color: #555;
+  margin: 4px 0 0;
+}
+
+/* === MODAL === */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: #121212;
+  color: white;
+  border-radius: 20px;
+  width: 80%;
+  max-width: 900px;
+  padding: 30px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.modal-body {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.modal-img {
+  width: 40%;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.modal-info {
+  flex: 1;
+}
+
+.modal-info h2 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.modal-meta {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 10px;
+}
+
+.modal-rating {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #ffd700;
+}
+
+.modal-plot {
+  font-size: 15px;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+.modal-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.watch-btn {
+  background: #6a00f4;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s;
+}
+
+.watch-btn:hover {
+  background: #8c2bff;
+}
+
+.fav-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #444;
+  color: white;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  color: #fff;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close-btn:hover {
+  color: #ff4d4d;
+}
