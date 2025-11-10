@@ -1,4 +1,4 @@
-import Navbar from '../components/navbar/NavBar';
+import NavBar from "../components/NavBar/NavBar";
 import React, { useState } from 'react'
 import { Outlet } from 'react-router-dom'
 import NavbarTwo from '../components/navbartwo/Navbar-two';
