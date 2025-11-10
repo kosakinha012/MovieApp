@@ -9,7 +9,7 @@ function Layout() {
   return (
     <div className='layout'>
       <div className='navbar'>
-        <Navbar />
+        <NavBar />
       </div>
 
       <div className='content'>
