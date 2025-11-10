@@ -2,6 +2,7 @@ import Homepage from "./pages/homepage/Homepage";
 import Layout from "./pages/Layout";
 import { createBrowserRouter } from "react-router-dom";
 import Favoritos from "./pages/FavoritoPage/FavoritoPage"
+import EmAlta from "./pages/emalta/EmAlta";
 const router = createBrowserRouter([
   {
     path: "/",
@@ -14,6 +15,10 @@ const router = createBrowserRouter([
       {
         path: "/favoritos",
         element: <Favoritos/>
+      },
+        {
+        path: "/emAlta",
+        element: <EmAlta/>
       },
     ],
   },
